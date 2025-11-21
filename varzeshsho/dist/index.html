@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>varzeshsho</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fa">
+
+<head>
+  <meta charset="UTF-8">
+  <title>سایت مربی ورزش</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ---------------------------
+     فرم لاگین
+--------------------------- -->
+  <div class="login-container" id="login-section">
+    <h2>ورود به حساب</h2>
+    <input type="text" id="nameInput" placeholder="نام و نام خانوادگی">
+    <input type="email" id="emailInput" placeholder="ایمیل">
+    <input type="password" id="passwordInput" placeholder="رمز عبور">
+    <button onclick="loginUser()">ورود</button>
+  </div>
+
+  <!-- ---------------------------
+     بقیه سایت بعد از ورود
+--------------------------- -->
+  <div id="mainContent" style="display:none;">
+
+    <!-- ناوبری -->
+    <nav class="nav-bar">
+      <button class="tab-btn" data-target="trainings">تمرینات</button>
+      <button class="tab-btn" data-target="ai-program">گرفتن برنامه</button>
+      <button class="tab-btn" data-target="support">پشتیبانی</button>
+      <button class="tab-btn" data-target="account">اکانت</button>
+    </nav>
+
+    <!-- بخش تمرینات -->
+    <section id="trainings" class="tab-section">
+      <h2>تمرینات</h2>
+      <div class="neon-border">تمرینات جزئی</div>
+      <div class="neon-border">تمرینات حرفه‌ای</div>
+    </section>
+
+    <!-- بخش گرفتن برنامه -->
+    <section id="ai-program" class="tab-section" style="display:none;">
+      <h2>گرفتن برنامه ورزشی</h2>
+      <form id="programForm">
+        <input class="input-field" name="age" type="number" placeholder="سن" required>
+        <input class="input-field" name="weight" type="number" placeholder="وزن (کیلوگرم)" required>
+        <input class="input-field" name="height" type="number" placeholder="قد (سانتی‌متر)" required>
+        <textarea class="input-field" name="extra" placeholder="توضیحات اضافی"></textarea>
+        <button class="neon-border" type="submit">گرفتن برنامه</button>
+      </form>
+      <p id="aiOutput"></p>
+    </section>
+
+    <!-- بخش پشتیبانی -->
+    <section id="support" class="tab-section" style="display:none;">
+      <h2>پشتیبانی</h2>
+      <p>کاربر: <span id="supportUser"></span></p>
+      <form id="supportForm">
+        <input class="input-field" type="email" placeholder="ایمیل شما" id="supportEmail" required>
+        <textarea class="input-field" placeholder="متن پیام شما" required></textarea>
+        <button class="neon-border" type="submit">ارسال پیام</button>
+      </form>
+    </section>
+
+    <!-- بخش اکانت -->
+    <section id="account" class="tab-section" style="display:none;">
+      <h2>account</h2>
+      <p>welcom، <span id="accountUser"></span></p>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

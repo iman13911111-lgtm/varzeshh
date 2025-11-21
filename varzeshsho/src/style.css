@@ -1,0 +1,126 @@
+/* ---------------------------
+      بدنه سایت
+--------------------------- */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #fff;
+  color: #ff6600;
+}
+
+/* ---------------------------
+      فرم لاگین
+--------------------------- */
+.login-container {
+  width: 300px;
+  margin: 80px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 140, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.login-container h2 {
+  text-align: center;
+  color: #ff7a00;
+}
+.login-container input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #ffb472;
+  outline: none;
+  font-size: 15px;
+}
+.login-container button {
+  padding: 12px;
+  background: #ff7a00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.login-container button:hover {
+  background: #e06900;
+}
+
+/* ---------------------------
+      دکمه‌ها و بخش نئونی
+--------------------------- */
+.neon-border {
+  border: 2px solid #ff6600;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+  margin: 10px 0;
+  transition: all 0.3s;
+  color: #ff6600;
+  background: #fff;
+  box-shadow: 0 0 5px #ff6600, 0 0 10px #ff6600, 0 0 20px #ff6600;
+}
+.neon-border:hover {
+  background: #ff6600;
+  color: #fff;
+  box-shadow: 0 0 10px #ff9900, 0 0 20px #ff9900, 0 0 30px #ff9900;
+}
+
+/* ---------------------------
+      فرم‌ها
+--------------------------- */
+.input-field {
+  background: #fff;
+  border: 2px solid #ff6600;
+  color: #ff6600;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+  box-shadow: 0 0 5px #ff6600, 0 0 10px #ff6600;
+}
+.input-field::placeholder {
+  color: #ff9900;
+}
+
+/* ---------------------------
+      عناوین
+--------------------------- */
+h1,
+h2 {
+  text-shadow: 0 0 5px #ff6600, 0 0 10px #ff6600, 0 0 15px #ff9900;
+}
+
+/* ---------------------------
+      نوار پایین
+--------------------------- */
+.nav-bar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  border-top: 2px solid #ff6600;
+  padding: 10px 0;
+  background: #fff;
+  box-shadow: 0 -2px 10px #ffcc99;
+}
+.nav-bar .tab-btn {
+  background: #fff;
+  border: 2px solid #ff6600;
+  color: #ff6600;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 0 5px #ff6600, 0 0 10px #ff6600;
+}
+.nav-bar .tab-btn:hover {
+  background: #ff6600;
+  color: #fff;
+  box-shadow: 0 0 10px #ff9900, 0 0 20px #ff9900, 0 0 30px #ff9900;
+}
